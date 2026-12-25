@@ -12,7 +12,14 @@ body {
 	background: #fbf9f6;
 }
 a {
-	color: inherit;
+	color: #6750c9;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 3px;
+}
+a:focus-visible,
+#shareBtn:focus-visible {
+	outline: 3px solid #6750c9;
+	outline-offset: 4px;
 }
 #canvas {
 	height: 96vh;
@@ -29,13 +36,13 @@ a {
 }
 #about {
 	text-align: center;
-	font-size: 1.2rem;
+	font-size: 1.05rem;
 	line-height: 1.75;
 	padding: 0rem 2rem 1rem;
-	color: #2c3d51;
+	color: #5e5866;
 }
 #about a {
-	font-weight: 500;
+	font-weight: 600;
 }
 #ball {
 	transform: translateZ(0);
@@ -48,32 +55,56 @@ a {
 #play {
 	cursor: pointer;
 }
+#play:hover {
+	fill: #5943b5;
+	stroke: #5943b5;
+}
+#play:focus-visible {
+	outline: none;
+	filter: drop-shadow(0 0 3px #6750c9);
+	stroke: #342360;
+}
 #finalscore,
 #best {
 	font-size: 70%;
-	fill: #34495e;
+	fill: #342360;
 }
 #best {
-	font-style: italic;
+	font-style: normal;
 	font-size: 50%;
 }
 #tip {
-	font-weight: 300;
+	font-weight: 400;
 	font-size: 18%;
-	font-style: italic;
+	font-style: normal;
+	fill: #5e5866;
 	padding: 0.5rem 2rem 0rem;
 }
 #shareBtn {
-	background: #1d9bf0;
+	box-sizing: border-box;
+	background: #6750c9;
+	box-shadow: 0 6px 16px rgba(103, 80, 201, .22);
 	color: #fff;
-	width: 150px;
+	width: 180px;
+	min-height: 44px;
 	text-align: center;
 	text-decoration: none;
-	border-radius: 2rem;
-	padding: 0.3rem 1.5rem;
+	border: 2px solid transparent;
+	border-radius: 12px;
+	padding: 0.5rem 1.5rem;
 	margin: 1rem auto 0px;
-	font-size: 1.25rem;
+	font-size: 1.1rem;
+	font-weight: 600;
+	line-height: 1.5;
 	display: block;
+	transition: background-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+#shareBtn:hover {
+	background: #5943b5;
+	box-shadow: 0 8px 20px rgba(103, 80, 201, .28);
+}
+#shareBtn:active {
+	transform: translateY(1px);
 }
 #shareBtn.hide {
 	visibility: hidden;

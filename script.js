@@ -9,8 +9,8 @@ const loopTapApp = Vue.createApp({
 			state: "init",
 			prevTapTime: 0,
 			colors: [
-				"#ED5565",
-				"#D9444F",
+				"#6750c9",
+				"#5943b5",
 				"#ED5F56",
 				"#DA4C43",
 				"#F87D52",

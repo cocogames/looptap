@@ -73,7 +73,7 @@
 					<path
 						id="arc"
 						fill="none"
-						v-bind:stroke="colors[Math.floor(score / 10)] || colors[Math.floor((score - 270) / 10)] || '#bdc3c7'"
+						v-bind:stroke="colors[Math.floor(score / 10)] || colors[Math.floor((score - 270) / 10)] || '#6750c9'"
 						stroke-width="10"
 						stroke-linejoin="round"
 						stroke-linecap="round"
@@ -84,20 +84,25 @@
 						cx="50"
 						cy="50"
 						r="4"
-						fill="#2C3D51"
+						fill="#6750c9"
 						v-bind:class="state"
 						v-bind:style="'animation-duration: '+(2000 - taps * 5) + 'ms'"
 					/>
 					<polygon
 						id="play"
 						points="45,45 55,50 45,55"
-						fill="#2C3D51"
-						stroke="#2C3D51"
+						fill="#6750c9"
+						stroke="#6750c9"
 						stroke-width="5"
 						stroke-linejoin="round"
 						stroke-linecap="round"
+						tabindex="0"
+						role="button"
+						aria-label="Start game"
 						v-if="state !== 'started'"
 						v-on:click="startPlay"
+						v-on:keyup.enter="startPlay"
+						v-on:keyup.space="startPlay"
 					/>
 				</svg>
 			</div>
